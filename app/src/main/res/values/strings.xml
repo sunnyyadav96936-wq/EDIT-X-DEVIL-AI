@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EDIT X DEVIL AI</string>
+
+    <!-- Branding -->
+    <string name="brand_title">EDIT X DEVIL</string>
+    <string name="brand_ai_badge">AI</string>
+    <string name="brand_tagline">Obsidian Gold Reel Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_publish">Publish</string>
+
+    <!-- Dashboard Modules -->
+    <string name="module_reel_generator">AI Reel Generator</string>
+    <string name="module_trending_topics">Trending Topics</string>
+    <string name="module_script_generator">Script Generator</string>
+    <string name="module_voice_studio">AI Voice Studio</string>
+    <string name="module_reel_editor">Reel Editor</string>
+    <string name="module_reel_library">My Reel Library</string>
+    <string name="module_instagram_publish">Instagram Publishing</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_app_emblem">EDIT X DEVIL studio emblem</string>
+    <string name="cd_hero_banner">Luxury obsidian and gold editing studio backdrop</string>
+    <string name="cd_voice_banner">Studio condenser microphone with golden soundwaves</string>
+    <string name="cd_trending_banner">Golden ascending light ribbons backdrop</string>
+    <string name="cd_empty_reels">Golden clapperboard and vertical reel screen</string>
+    <string name="cd_delete_project">Delete project</string>
+    <string name="cd_rename_project">Rename project</string>
+    <string name="cd_copy_text">Copy text to clipboard</string>
+    <string name="cd_share_pack">Share reel pack</string>
+    <string name="cd_preview_reel">Open 9:16 reel preview</string>
+    <string name="cd_edit_reel">Edit reel project</string>
+    <string name="cd_play_pause">Play or pause preview</string>
+    <string name="cd_stop_voice">Stop voiceover</string>
+
+    <!-- Security & Status -->
+    <string name="ig_disabled_badge">OFFICIAL API NOT CONFIGURED</string>
+    <string name="ig_no_password_notice">EDIT X DEVIL AI never asks for or stores Instagram passwords.</string>
+    <string name="ai_status_online_note">Powered by Gemini via Firebase AI Logic (free tier, no API key needed). Internet required for online generation.</string>
+</resources>
